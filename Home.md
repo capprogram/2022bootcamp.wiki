@@ -6,9 +6,9 @@
 [Install nano](https://github.com/capprogram/2022bootcamp/blob/master/install-nano.md)     
 [Git prep](https://github.com/capprogram/2022bootcamp/blob/master/git-prep.md)
 
-## Linux (for in-person participants only):
+## Linux (optional):
 [Linux tutorial](https://github.com/capprogram/2022bootcamp/blob/master/linuxtutorial/linux.md)    
-After completing the linux tutorial, you should make a directory in /afs/cas.unc.edu/users/y/o/yourname/public to hold the rest of your boot camp work. If your initial disk space allocation runs out, we can arrange additional space, but it's likely to be sufficient. You can work directly on any linux machine in Hell's Kitchen (the astro computing lab).    
+Parts I and II of the Linux tutorial are for in-person participants only. Part III applies to anyone. After completing the Linux tutorial, you can make a directory in /afs/cas.unc.edu/users/y/o/yourname/public to hold any boot camp work you complete on a department Linux machine. If your initial disk space allocation runs out, we can arrange additional space, but it's likely to be sufficient. You can work directly on any Linux machine in Hell's Kitchen (the astro computing lab). It's also fine to just work on your laptop, albeit it may be less powerful.
 [Linux bonus tracks](https://github.com/capprogram/2017bootcamp-general/blob/master/morelinux.md)
 
 ## Plain-Text Editing: 
